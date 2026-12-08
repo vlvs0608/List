@@ -1,0 +1,262 @@
+digraph List {
+   rankdir=TB;
+   bgcolor="#0D1117";
+  nodesep=0.6;
+  ranksep=1.0;
+  splines=ortho;
+   node [shape=plaintext, fontcolor="white", fontsize=14];
+   edge [fontsize=11, fontcolor="white"];
+
+   verify_node [shape=plaintext, label=<
+     <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" COLOR="#F85149">
+       <TR><TD BGCOLOR="#161B22" COLSPAN="3"><FONT COLOR="#F85149"><B>VERIFY: 1 error</B></FONT></TD></TR>
+       <TR><TD BGCOLOR="#161B22"><FONT COLOR="#58A6FF"><B>Code</B></FONT></TD>
+           <TD BGCOLOR="#161B22"><FONT COLOR="#58A6FF"><B>Index</B></FONT></TD>
+           <TD BGCOLOR="#161B22"><FONT COLOR="#58A6FF"><B>Message</B></FONT></TD></TR>
+       <TR><TD><FONT COLOR="#F85149">4</FONT></TD>
+           <TD><FONT COLOR="#C9D1D9">2</FONT></TD>
+           <TD><FONT COLOR="#C9D1D9">pref[next[i]] != i</FONT></TD></TR>
+     </TABLE>>];
+   table_node [shape=plaintext, label=<
+     <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" COLOR="#30363D">
+       <TR><TD BGCOLOR="#161B22"><FONT COLOR="#58A6FF"><B>Index</B></FONT></TD>
+           <TD BGCOLOR="#161B22"><FONT COLOR="#58A6FF"><B>Data</B></FONT></TD>
+           <TD BGCOLOR="#161B22"><FONT COLOR="#58A6FF"><B>Next</B></FONT></TD>
+           <TD BGCOLOR="#161B22"><FONT COLOR="#58A6FF"><B>Prev</B></FONT></TD>
+           <TD BGCOLOR="#161B22"><FONT COLOR="#58A6FF"><B>Status</B></FONT></TD></TR>
+       <TR><TD><FONT COLOR="#008B8B">0</FONT></TD>
+           <TD><FONT COLOR="#008B8B">666</FONT></TD>
+           <TD><FONT COLOR="#008B8B">3</FONT></TD>
+           <TD><FONT COLOR="#008B8B">2</FONT></TD>
+           <TD><FONT COLOR="#008B8B">USED</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">5</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#B22222">2</FONT></TD>
+           <TD><FONT COLOR="#B22222">77</FONT></TD>
+           <TD><FONT COLOR="#B22222">5</FONT></TD>
+           <TD><FONT COLOR="#B22222">4</FONT></TD>
+           <TD><FONT COLOR="#B22222">ERROR</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#008B8B">3</FONT></TD>
+           <TD><FONT COLOR="#008B8B">88</FONT></TD>
+           <TD><FONT COLOR="#008B8B">4</FONT></TD>
+           <TD><FONT COLOR="#008B8B">0</FONT></TD>
+           <TD><FONT COLOR="#008B8B">USED</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#008B8B">4</FONT></TD>
+           <TD><FONT COLOR="#008B8B">99</FONT></TD>
+           <TD><FONT COLOR="#008B8B">2</FONT></TD>
+           <TD><FONT COLOR="#008B8B">3</FONT></TD>
+           <TD><FONT COLOR="#008B8B">USED</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">5</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">6</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">6</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">7</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">7</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">8</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">8</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">9</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">9</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">10</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">10</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">11</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">11</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">12</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">12</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">13</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">13</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">14</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">14</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">15</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+       <TR><TD><FONT COLOR="#2E8B57">15</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">0</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">-1</FONT></TD>
+           <TD><FONT COLOR="#2E8B57">FREE</FONT></TD></TR>
+     </TABLE>>];
+   subgraph cluster_graph {
+       node_0 [shape=box, style="rounded,filled", fillcolor="#008B8B", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 0</B></TD></TR>
+           <TR><TD>Data: 666</TD></TR>
+           <TR><TD>Next: 3 | Prev: 2</TD></TR>
+         </TABLE>>];
+       node_1 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 1</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 5 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_2 [shape=box, style="rounded,filled", fillcolor="#B22222", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 2</B></TD></TR>
+           <TR><TD>Data: 77</TD></TR>
+           <TR><TD>Next: 5 | Prev: 4</TD></TR>
+         </TABLE>>];
+       node_3 [shape=box, style="rounded,filled", fillcolor="#008B8B", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 3</B></TD></TR>
+           <TR><TD>Data: 88</TD></TR>
+           <TR><TD>Next: 4 | Prev: 0</TD></TR>
+         </TABLE>>];
+       node_4 [shape=box, style="rounded,filled", fillcolor="#008B8B", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 4</B></TD></TR>
+           <TR><TD>Data: 99</TD></TR>
+           <TR><TD>Next: 2 | Prev: 3</TD></TR>
+         </TABLE>>];
+       node_5 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 5</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 6 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_6 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 6</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 7 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_7 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 7</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 8 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_8 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 8</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 9 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_9 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 9</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 10 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_10 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 10</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 11 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_11 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 11</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 12 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_12 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 12</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 13 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_13 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 13</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 14 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_14 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 14</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: 15 | Prev: -1</TD></TR>
+         </TABLE>>];
+       node_15 [shape=box, style="rounded,filled", fillcolor="#2E8B57", fontcolor="white", label=<
+         <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0">
+           <TR><TD><B>Index: 15</B></TD></TR>
+           <TR><TD>Data: 0</TD></TR>
+           <TR><TD>Next: -1 | Prev: -1</TD></TR>
+         </TABLE>>];
+       { rank=same;
+           node_0;
+           node_1;
+           node_2;
+           node_3;
+           node_4;
+           node_5;
+           node_6;
+           node_7;
+           node_8;
+           node_9;
+           node_10;
+           node_11;
+           node_12;
+           node_13;
+           node_14;
+           node_15;
+       }
+       node_0 -> node_1 [style=invis, weight=100];
+       node_1 -> node_2 [style=invis, weight=100];
+       node_2 -> node_3 [style=invis, weight=100];
+       node_3 -> node_4 [style=invis, weight=100];
+       node_4 -> node_5 [style=invis, weight=100];
+       node_5 -> node_6 [style=invis, weight=100];
+       node_6 -> node_7 [style=invis, weight=100];
+       node_7 -> node_8 [style=invis, weight=100];
+       node_8 -> node_9 [style=invis, weight=100];
+       node_9 -> node_10 [style=invis, weight=100];
+       node_10 -> node_11 [style=invis, weight=100];
+       node_11 -> node_12 [style=invis, weight=100];
+       node_12 -> node_13 [style=invis, weight=100];
+       node_13 -> node_14 [style=invis, weight=100];
+       node_14 -> node_15 [style=invis, weight=100];
+       node_1 -> node_5[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_2 -> node_5[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_3 -> node_4[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_4 -> node_2[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_5 -> node_6[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_6 -> node_7[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_7 -> node_8[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_8 -> node_9[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_9 -> node_10[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_10 -> node_11[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_11 -> node_12[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_12 -> node_13[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_13 -> node_14[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_14 -> node_15[color="#39D353", penwidth=1, constraint=false, xlabel="next", fontcolor="#39D353"];
+       node_2 -> node_4 [color="#58A6FF", style=dashed, penwidth=1, constraint=false, xlabel="prev", fontcolor="#58A6FF"];
+       node_3 -> node_0 [color="#58A6FF", style=dashed, penwidth=1, constraint=false, xlabel="prev", fontcolor="#58A6FF"];
+       node_4 -> node_3 [color="#58A6FF", style=dashed, penwidth=1, constraint=false, xlabel="prev", fontcolor="#58A6FF"];
+   err_0 [shape=box, style="rounded,filled", fillcolor="#B22222", fontcolor="white", label="ERROR: pref[next[i]] != i, idx=2";
+]   node_2 -> err_0 [style=dotted, color="#F85149"];
+   head [shape=box, style="rounded,filled", fillcolor="#A855F7", fontcolor="white", label="HEAD"];
+   head -> node_2 [style=dotted, color="#A855F7"];
+   tail [shape=box, style="rounded,filled", fillcolor="#A855F7", fontcolor="white", label="Tail"];
+   tail -> node_3 [style=dotted, color="#A855F7"];
+   }
+}

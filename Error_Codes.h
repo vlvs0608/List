@@ -1,6 +1,7 @@
 #ifndef ERROR_CODES_H
 #define ERROR_CODES_H
 #include "List_Init.h"
+#define MAX_ERRORS 64
 
 enum Error_Code
 {

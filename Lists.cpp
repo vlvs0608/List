@@ -14,20 +14,22 @@ int main( const int argc, const char * argv[] )
     List list = {};
     Create_List( &list );
 
-    Push_Value( &list, 35, 1 );
-    Push_Value( &list, 77, 2 );
-    Push_Value( &list, 88, 1 );
-    Push_Value( &list, 99, 3 );
+    Insert_Value( &list, 35, 1 );
+    Insert_Value( &list, 77, 2 );
+    Insert_Value( &list, 88, 1 );
+    Insert_Value( &list, 99, 3 );
 
-    Print_List( &list );
+    //list.next[2] = 5;
 
-    Dump_List_Png( &list, argv[1], argv[2] );
+   // Dump_List_Png( &list, argv[1], argv[2] );
 
     Remove_Value( &list, 2 );
 
-    putchar( '\n' );
+    //Push_Value( &list, 111, 1 );
 
-    Print_List( &list );
+    Dump_List_Png( &list, argv[1], argv[2] );
+
+    putchar( '\n' );
 
     Destroy_List( &list );
 

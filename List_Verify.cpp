@@ -22,7 +22,7 @@ int List_Verify( List * list, Error * errs )
     }
 
     if( list->deita[0] != POISON )
-        Add_Error(errs, &err_count, ERR_HEAD, 0, " deita[0] != POISON " );
+        Add_Error( errs, &err_count, ERR_HEAD, 0, "deita[0] != POISON" );
 
     Check_Capacity( list, errs, &err_count );
 
@@ -38,11 +38,11 @@ void Check_Capacity( List * list, Error * errs, int * err_count )
     for( int i = 0; i < list->capacity; i++ )
     {
         int nx = list->next[i], pr = list->pref[i];
-        if( nx < 0 || nx >= list->capacity || pr < 0 || pr >= list->capacity )
+        if( nx < -1 || nx >= list->capacity || pr < -1 || pr >= list->capacity )
         {
             int free_ok = ( i != 0 && nx == -1 && pr == -1 );
             if( !free_ok )
-                ADD_ERR( ERR_CAPACITY, i, " index out of range " );
+                ADD_ERR( ERR_CAPACITY, i, "index out of range" );
         }
     }
 }
@@ -59,10 +59,10 @@ void Check_Next_Prev( List * list, Error * errs, int * err_count )
             continue;
 
         if( list->next[list->pref[i]] != i )
-            ADD_ERR( ERR_PREV, i, " next[pref[i]] != i " );
+            ADD_ERR( ERR_PREV, i, "next[pref[i]] != i" );
 
         if( list->pref[list->next[i]] != i )
-            ADD_ERR( ERR_NEXT, i, " pref[next[i]] != i " );
+            ADD_ERR( ERR_NEXT, i, "pref[next[i]] != i" );
     }
 }
 
@@ -70,7 +70,15 @@ void Check_Size( List * list, Error * errs, int * err_count )
 {
     int used = 0;
     for( int i = 1; i < list->capacity; i++ )
-        if( list->next[i] != -1 ) used++;
-    if( used != list->size )
-        ADD_ERR( ERR_SIZE, used, " size mismatch " );
+    {
+        if( list->pref[i] != -1 )
+            used++;
+        else
+        {
+            if( list->deita[i] != 0 )
+                ADD_ERR( ERR_SIZE, i, "data canary" );
+        }
+    }
+    if( used != (int)list->size )
+        ADD_ERR( ERR_SIZE, used, "size mismatch" );
 }
